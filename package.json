@@ -1,0 +1,17 @@
+{
+  "name": "nova-key-bot",
+  "version": "1.0.0",
+  "description": "Discord bot + key API for the Nova UI key system",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/selftest.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.5"
+  }
+}
